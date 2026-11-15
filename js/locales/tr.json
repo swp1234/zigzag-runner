@@ -1,7 +1,9 @@
 {
   "app": {
     "title": "Zigzag Runner - Yön Değişikliği Arcade Oyunu",
-    "description": "Bir dokunuşta yön değiştir! Sınırsız zigzag yollarında koşarken paraları topla. En bağımlayıcı tek-dokunuş arcade oyunu."
+    "description": "Bir dokunuşta yön değiştir! Sınırsız zigzag yollarında koşarken paraları topla. En bağımlayıcı tek-dokunuş arcade oyunu.",
+    "skipLink": "İçeriğe geç",
+    "loading": "Yükleniyor..."
   },
   "menu": {
     "title": "Zigzag Runner",
@@ -20,7 +22,8 @@
     "coins": "Paralar",
     "nearMiss": "YAKIN!",
     "moreGames": "Daha fazla oyun",
-    "speed": "HIZ"
+    "speed": "HIZ",
+    "back": "DopaBrain Ana Sayfa"
   },
   "gameover": {
     "label": "OYUN BİTTİ",

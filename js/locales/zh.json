@@ -1,7 +1,9 @@
 {
   "app": {
     "title": "Zigzag Runner - 锯齿形跑步者 | 方向改变街机游戏",
-    "description": "一键改变方向！在无尽的锯齿形路径上跑步并收集硬币。最令人上瘾的单点击街机游戏。"
+    "description": "一键改变方向！在无尽的锯齿形路径上跑步并收集硬币。最令人上瘾的单点击街机游戏。",
+    "skipLink": "跳到内容",
+    "loading": "加载中..."
   },
   "menu": {
     "title": "Zigzag Runner",
@@ -20,7 +22,8 @@
     "coins": "硬币",
     "nearMiss": "好险!",
     "moreGames": "更多游戏",
-    "speed": "速度"
+    "speed": "速度",
+    "back": "DopaBrain 主页"
   },
   "gameover": {
     "label": "游戏结束",

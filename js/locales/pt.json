@@ -1,7 +1,9 @@
 {
   "app": {
     "title": "Zigzag Runner - Jogo de Arcade de Mudança de Direção",
-    "description": "Um toque para mudar de direção! Colete moedas enquanto corre em caminhos infinitos em zigue-zague. O jogo de arcade de um toque mais viciante."
+    "description": "Um toque para mudar de direção! Colete moedas enquanto corre em caminhos infinitos em zigue-zague. O jogo de arcade de um toque mais viciante.",
+    "skipLink": "Ir para o conteúdo",
+    "loading": "Carregando..."
   },
   "menu": {
     "title": "Zigzag Runner",
@@ -20,7 +22,8 @@
     "coins": "Moedas",
     "nearMiss": "QUASE!",
     "moreGames": "Mais jogos",
-    "speed": "VELOCIDADE"
+    "speed": "VELOCIDADE",
+    "back": "Início do DopaBrain"
   },
   "gameover": {
     "label": "FIM DE JOGO",

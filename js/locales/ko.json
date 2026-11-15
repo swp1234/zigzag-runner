@@ -1,7 +1,9 @@
 {
   "app": {
     "title": "Zigzag Runner - 지그재그 러너 | 방향 전환 아케이드 게임",
-    "description": "탭 한 번으로 방향 전환! 끝없는 지그재그 길 위에서 코인을 모으며 달리세요. 중독성 최고의 원탭 아케이드 게임."
+    "description": "탭 한 번으로 방향 전환! 끝없는 지그재그 길 위에서 코인을 모으며 달리세요. 중독성 최고의 원탭 아케이드 게임.",
+    "skipLink": "본문으로 이동",
+    "loading": "로딩 중..."
   },
   "menu": {
     "title": "Zigzag Runner",
@@ -20,7 +22,8 @@
     "coins": "코인",
     "nearMiss": "아슬아슬!",
     "moreGames": "더 많은 게임",
-    "speed": "속도"
+    "speed": "속도",
+    "back": "DopaBrain 홈"
   },
   "gameover": {
     "label": "GAME OVER",

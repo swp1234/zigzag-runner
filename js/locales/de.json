@@ -1,7 +1,9 @@
 {
   "app": {
     "title": "Zigzag Runner - Richtungswechsel Arcade Spiel",
-    "description": "Ein Tap zum Richtungswechsel! Sammle Münzen während du auf endlosen Zickzack-Pfaden läufst. Das süchtig machendste Ein-Tap-Arcade-Spiel."
+    "description": "Ein Tap zum Richtungswechsel! Sammle Münzen während du auf endlosen Zickzack-Pfaden läufst. Das süchtig machendste Ein-Tap-Arcade-Spiel.",
+    "skipLink": "Zum Inhalt",
+    "loading": "Wird geladen..."
   },
   "menu": {
     "title": "Zigzag Runner",
@@ -20,7 +22,8 @@
     "coins": "Münzen",
     "nearMiss": "KNAPP!",
     "moreGames": "Mehr Spiele",
-    "speed": "TEMPO"
+    "speed": "TEMPO",
+    "back": "DopaBrain Startseite"
   },
   "gameover": {
     "label": "SPIEL VORBEI",

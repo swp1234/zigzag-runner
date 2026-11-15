@@ -1,7 +1,9 @@
 {
   "app": {
     "title": "Zigzag Runner - Permainan Arcade Perubahan Arah",
-    "description": "Satu ketukan untuk mengubah arah! Kumpulkan koin sambil berlari di jalan zigzag yang tak terbatas. Permainan arcade satu ketukan paling adiktif."
+    "description": "Satu ketukan untuk mengubah arah! Kumpulkan koin sambil berlari di jalan zigzag yang tak terbatas. Permainan arcade satu ketukan paling adiktif.",
+    "skipLink": "Lewati ke konten",
+    "loading": "Memuat..."
   },
   "menu": {
     "title": "Zigzag Runner",
@@ -20,7 +22,8 @@
     "coins": "Koin",
     "nearMiss": "HAMPIR!",
     "moreGames": "Game lainnya",
-    "speed": "KECEPATAN"
+    "speed": "KECEPATAN",
+    "back": "Beranda DopaBrain"
   },
   "gameover": {
     "label": "GAME OVER",

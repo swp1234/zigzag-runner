@@ -1,7 +1,9 @@
 {
   "app": {
     "title": "Zigzag Runner - Direction Change Arcade Game",
-    "description": "One tap to change direction! Collect coins while running on endless zigzag paths. The most addictive one-tap arcade game."
+    "description": "One tap to change direction! Collect coins while running on endless zigzag paths. The most addictive one-tap arcade game.",
+    "skipLink": "Skip to content",
+    "loading": "Loading..."
   },
   "menu": {
     "title": "Zigzag Runner",
@@ -20,7 +22,8 @@
     "coins": "Coins",
     "nearMiss": "CLOSE!",
     "moreGames": "More Games",
-    "speed": "SPEED"
+    "speed": "SPEED",
+    "back": "DopaBrain Home"
   },
   "gameover": {
     "label": "GAME OVER",

@@ -1,7 +1,9 @@
 {
   "app": {
     "title": "Zigzag Runner - Jeu d'Arcade de Changement de Direction",
-    "description": "Un seul geste pour changer de direction! Collecte des pièces en courant sur des chemins en zigzag sans fin. Le jeu d'arcade à un seul geste le plus addictif."
+    "description": "Un seul geste pour changer de direction! Collecte des pièces en courant sur des chemins en zigzag sans fin. Le jeu d'arcade à un seul geste le plus addictif.",
+    "skipLink": "Aller au contenu",
+    "loading": "Chargement..."
   },
   "menu": {
     "title": "Zigzag Runner",
@@ -20,7 +22,8 @@
     "coins": "Pièces",
     "nearMiss": "JUSTE!",
     "moreGames": "Plus de jeux",
-    "speed": "VITESSE"
+    "speed": "VITESSE",
+    "back": "Accueil DopaBrain"
   },
   "gameover": {
     "label": "FIN DE PARTIE",
