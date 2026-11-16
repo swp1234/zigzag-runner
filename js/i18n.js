@@ -34,10 +34,17 @@ class I18n {
     }
 
     t(key) {
+        const root = this.translations[this.currentLang];
+        if (!root) return key;
+        if (Object.prototype.hasOwnProperty.call(root, key)) return root[key];
         const keys = key.split('.');
-        let value = this.translations[this.currentLang];
-        for (const k of keys) {
-            if (value && value[k]) value = value[k];
+        let value = root;
+        for (let i = 0; i < keys.length; i += 1) {
+            if (!value || typeof value !== 'object') return key;
+            const rest = keys.slice(i).join('.');
+            if (Object.prototype.hasOwnProperty.call(value, rest)) return value[rest];
+            const k = keys[i];
+            if (Object.prototype.hasOwnProperty.call(value, k)) value = value[k];
             else return key;
         }
         return value;
